@@ -1,0 +1,1 @@
+# kontrolery---funkcii
